@@ -1,6 +1,7 @@
 const button = document.getElementById('search-button');
 const input = document.getElementById('city-input');
 
+
 const cityName = document.getElementById('city-name');
 const cityTime = document.getElementById('city-time');
 const cityTemp = document.getElementById('city-temp');
